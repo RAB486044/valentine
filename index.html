@@ -64,14 +64,13 @@
 
 <body>
 
-<!-- 🎵 Background music (optional) -->
-<audio autoplay loop>
-    <source src="music.mp3" type="audio/mpeg">
+<audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
 </audio>
 
 <div class="container" id="main">
     <h1>
-        Hey Vedanti 💖<br>
+        Hey Akashu 💖<br>
         Will you be my Valentine? 🌹
     </h1>
 
@@ -87,6 +86,18 @@
         noBtn.style.left = x + "px";
         noBtn.style.top = y + "px";
     }
+<script>
+function yesClicked() {
+    document.getElementById("bgMusic").play();
+
+    document.body.innerHTML = `
+        <h1 style="color:#ff4d6d;text-align:center;">
+            Yayyyy 💕😍<br>
+            Happy Valentine’s Day 🌹💖
+        </h1>
+    `;
+}
+</script>
 
     function yesClicked() {
         document.body.innerHTML = `
@@ -113,4 +124,5 @@
 
 </body>
 </html>
+
 
